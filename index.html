@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mark Counter</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+
+</head>
+
+<body>
+
+    <section id="init">
+
+        <div id="tot">
+            <h3>Total Questions:</h3>
+            <input id="total" type="number" min="1" max="200">
+        </div>
+
+        <div id="neg">
+            <h3>Negative mark for wrong answer:</h3>
+            <input type="number" id="negative" min="0" max="5" step="0.25">
+        </div>
+
+        <button id="start">Start</button>
+    </section>
+
+    <div id="clarify">
+        <h3 id="correct">If your answer was right, type: 'y'</h3>
+        <h3 id="wrong">If your answer was wrong, type: 'n'</h3>
+        <h3 id="empty">If you didn't answer, type: 'u'</h3>
+        <h3 id="confuse">If you are not sure about the answer, type: 'c'</h3>
+    </div>
+
+    <div id="input-box">
+        <p>Question <span id="change">1</span> of <span id="ultimate"></span></p>
+        <input type="text" id="write" autofocus>
+        <button id="btn">Next</button>
+    </div>
+
+
+    <div id="result">
+    </div>
+
+
+    <div>
+        <button id="reset">Reset</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

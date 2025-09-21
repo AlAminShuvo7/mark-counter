@@ -1,0 +1,108 @@
+.roboto-normal {
+  font-family: "Roboto", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings:
+    "wdth" 100;
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: "Roboto", sans-serif;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+#correct {
+  color: darkgreen;
+  font-size: 16px;
+}
+#wrong {
+  color: darkred;
+  font-size: 16px;
+}
+#empty {
+  color: #333;
+  font-size: 16px;
+}
+#confuse {
+  color: orangered;
+  font-size: 16px;
+}
+#init {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  gap: 10px;
+}
+#tot, #neg {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  justify-content: center;
+  align-items: center;
+}
+#tot input, #neg input {
+  height: 30px;
+  text-align: center;
+  width: 100px;
+}
+#neg h3 {
+  color: red;
+  font-size: 16px;
+}
+#start {
+  padding: 5px 10px;
+  cursor: pointer;
+}
+#clarify, #input-box {
+  display: none;
+}
+#clarify {
+  margin-top: 10px;
+  font-size: 14px;
+  flex-direction: column;
+  gap: 5px;
+  text-align: center;
+}
+#input-box{
+  margin-top: 20px;
+  flex-direction: column;
+  gap: 10px;
+  align-items: center;
+}
+#input-box p {
+  color: red;
+  font-size: 18px;
+  font-weight: bold;
+}
+#input-box input {
+  height: 30px;
+  text-align: center;
+}
+#input-box button {
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: lightskyblue;
+  border-radius: 3px;
+  border: 1px dotted #222;
+}
+#reset {
+  margin-top: 20px;
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: orange;
+  border-radius: 3px;
+  color: white;
+  font-weight: bold;
+  font-size: 20px;
+  border: none;
+  display: none;
+}
